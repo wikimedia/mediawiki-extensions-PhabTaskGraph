@@ -30,7 +30,7 @@ class PhabTaskGraphHooks {
 		$params = self::parseParams( func_get_args() );
 
 		$output = $parser->getOutput();
-		$output->addModules( 'ext.PTG_DateMultiLineGraph' );
+		$output->addModules( [ 'ext.PTG_DateMultiLineGraph' ] );
 
 		if ( isset( $params['width'] ) ) {
 			$width = $params['width'];
@@ -120,7 +120,7 @@ class PhabTaskGraphHooks {
 		$params = self::parseParams( func_get_args() );
 
 		$output = $parser->getOutput();
-		$output->addModules( 'ext.PTG_DateBarChart' );
+		$output->addModules( [ 'ext.PTG_DateBarChart' ] );
 
 		if ( isset( $params['width'] ) ) {
 			$width = $params['width'];
