@@ -1,0 +1,25 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"phabtaskgraph-desc": "فورس ڈائریکٹڈ گراف وچ فیبریکیٹر کم تعلقات ݙکھاندا ہے",
+	"phabtaskgraph-author-field-label": "لکھݨ آلا",
+	"phabtaskgraph-owner-field-label": "مالک",
+	"phabtaskgraph-tasks-field-label": "کم",
+	"phabtaskgraph-projects-field-label": "منصوبے",
+	"phabtaskgraph-status-field-label": "حالت",
+	"phabtaskgraph-width-field-label": "چوڑائی",
+	"phabtaskgraph-height-field-label": "اُچائی",
+	"phabtaskgraph-tasks-field-help": "کم ID دی کاما نال وکھ کیتی ڳئی لسٹ (\"T\" نال شروع کرݨا اختیاری)؛ جیویں 'T123456, T654321'",
+	"phabtaskgraph-projects-field-help": "منصوبہ ناواں دی کاما نال وکھ کیتی ڳئی لسٹ؛ جیویں 'MediaWiki-Platform-Team, Epic'",
+	"phabtaskgraph-width-field-help": "طے شدہ: 800",
+	"phabtaskgraph-height-field-help": "طے شدہ: 800",
+	"phabtaskgraph-status-open": "کھلا",
+	"phabtaskgraph-status-stalled": "رکیا ہویا",
+	"phabtaskgraph-status-resolved": "حل تھی ڳیا",
+	"phabtaskgraph-status-invalid": "غلط",
+	"phabtaskgraph-status-declined": "رد کر ݙتا ڳیا",
+	"phabtaskgraph-status-duplicate": "نقل"
+}
